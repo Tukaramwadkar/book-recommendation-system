@@ -1,0 +1,558 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fc;
+    color: #20243a;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: #17172f;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: 700;
+    color: #fff !important;
+}
+
+.brand-icon {
+    margin-right: 8px;
+}
+
+.nav-buttons .btn {
+    border-radius: 25px;
+    padding: 9px 22px;
+    font-weight: 500;
+}
+
+.nav-buttons .btn-primary {
+    background: #8064e9;
+    border-color: #8064e9;
+}
+
+.nav-buttons .btn-primary:hover {
+    background: #6749d6;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+
+    background:
+        radial-gradient(circle at 15% 20%, #6252c9 0%, transparent 35%),
+        linear-gradient(135deg, #17172f, #34245f, #6047a8);
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #d5c9ff;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    padding: 9px 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero-section h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.3;
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+.hero-section h1 span {
+    display: block;
+    color: #bba7ff;
+}
+
+.hero-section > .container > p {
+    font-size: 17px;
+    color: #e0dcf5;
+    max-width: 650px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+/* Hero Button */
+.hero-section .btn-primary {
+    background: #a58aff;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 35px;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-section .btn-primary:hover {
+    background: white;
+    color: #49358c;
+    transform: translateY(-4px);
+}
+
+/* Hero Statistics */
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 55px;
+}
+
+.hero-stats h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+.hero-stats p {
+    font-size: 13px;
+    color: #d5c9ff;
+    margin: 0;
+}
+
+/* Featured Books */
+.featured-section {
+    background: #f8f9fc;
+    padding: 80px 0;
+}
+
+.section-tag {
+    color: #8064e9;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 10px;
+    color: #20243a;
+}
+
+.section-description {
+    color: #777;
+    margin-top: 12px;
+}
+
+/* Book Cards */
+.book-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+    height: 100%;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.book-cover {
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.4;
+    padding: 20px;
+}
+
+.cover-one {
+    background: linear-gradient(135deg, #254d45, #6b9b79);
+}
+
+.cover-two {
+    background: linear-gradient(135deg, #b46b36, #e8b76a);
+}
+
+.cover-three {
+    background: linear-gradient(135deg, #173a63, #477ca9);
+}
+
+.book-info {
+    padding: 22px;
+}
+
+.book-info h5 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.book-info p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.book-rating {
+    color: #f5a623;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.book-rating span {
+    color: #333;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.book-category {
+    display: inline-block;
+    background: #eeeaff;
+    color: #7054d5;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background: #17172f;
+    color: #d6d6e5;
+    padding: 22px 0;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .nav-buttons .btn {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+
+    .hero-section {
+        min-height: 75vh;
+    }
+
+    .hero-section > .container > p {
+        font-size: 14px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats h3 {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .book-cover {
+        height: 220px;
+    }
+    
+/* Attractive Login Page */
+
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #17172f, #38266b, #8064e9);
+}
+
+/* Center Login Card */
+.auth-section {
+    min-height: calc(100vh - 65px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+/* Login Card */
+.auth-card {
+    width: 100%;
+    max-width: 390px;
+    background: #ffffff;
+    padding: 35px 32px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Login Heading */
+.auth-card h2 {
+    color: #252044;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.auth-card p {
+    color: #85819a;
+    font-size: 13px;
+}
+
+/* Input Fields */
+.auth-card .form-label {
+    color: #39344f;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.auth-card .form-control {
+    height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #e1deeb;
+    border-radius: 10px;
+    background: #faf9ff;
+    font-size: 14px;
+}
+
+.auth-card .form-control:focus {
+    background: #ffffff;
+    border-color: #8064e9;
+    box-shadow: 0 0 0 4px rgba(128, 100, 233, 0.12);
+}
+
+/* Login Button */
+.auth-card .btn-primary {
+    height: 48px;
+    background: linear-gradient(135deg, #8064e9, #6047c7);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 6px 15px rgba(128, 100, 233, 0.25);
+    transition: 0.3s;
+}
+
+.auth-card .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(128, 100, 233, 0.35);
+}
+
+/* Register Link */
+.auth-card a {
+    color: #7255d6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .auth-card {
+        padding: 30px 23px;
+    }
+
+    .auth-card h2 {
+        font-size: 24px;
+    }
+}
+
+}
+
+/* ================= BOOKS PAGE ================= */
+
+.books-page {
+    background: #f8f9fc;
+}
+
+/* Books Hero Section */
+.books-hero {
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #17172f, #38266b, #8064e9);
+    color: white;
+    text-align: center;
+}
+
+.books-tag {
+    display: inline-block;
+    color: #ded5ff;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    padding: 8px 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.books-hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.books-hero h1 span {
+    color: #c5b4ff;
+}
+
+.books-hero p {
+    color: #e1dcf5;
+    font-size: 16px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Books Section */
+.books-section {
+    min-height: 65vh;
+    padding: 65px 0;
+}
+
+.books-section .section-title {
+    margin-bottom: 8px;
+}
+
+/* Search Box */
+.book-search-box {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    margin-top: 25px;
+}
+
+.book-search-box .form-control,
+.book-search-box .form-select {
+    height: 48px;
+    border: 1px solid #e2deef;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.book-search-box .form-control:focus,
+.book-search-box .form-select:focus {
+    border-color: #8064e9;
+    box-shadow: 0 0 0 3px rgba(128,100,233,0.12);
+}
+
+/* Book List */
+#bookList {
+    margin-top: 15px;
+}
+
+/* Dynamic Book Card */
+.dynamic-book-card {
+    height: 100%;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.dynamic-book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.dynamic-book-cover {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #34245f, #8064e9);
+    color: white;
+}
+
+.dynamic-book-cover span {
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.dynamic-book-info {
+    padding: 22px;
+}
+
+.dynamic-book-info h5 {
+    color: #252044;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dynamic-book-info p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dynamic-book-info .book-price {
+    color: #6749d6;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.dynamic-book-info .book-rating {
+    margin-bottom: 12px;
+}
+
+.dynamic-book-info .book-category {
+    margin-top: 5px;
+}
+
+/* Empty and Loading Messages */
+#booksMessage {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Books Page Responsive */
+@media (max-width: 576px) {
+
+    .books-hero {
+        padding: 55px 15px;
+    }
+
+    .books-hero p {
+        font-size: 14px;
+    }
+
+    .books-section {
+        padding: 45px 0;
+    }
+
+    .book-search-box {
+        padding: 15px;
+    }
+
+    .dynamic-book-cover {
+        min-height: 160px;
+    }
+}
+
